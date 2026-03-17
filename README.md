@@ -54,12 +54,10 @@ This challenge was a massive level-up for my responsive design skills. Instead o
 One of the highlights was using the CSS `clamp()` function to make padding and font sizes perfectly scale across all devices without breaking the layout:
 ```css
 .container {
-  /* Fluid padding that breathes with the screen size */
   padding: clamp(20px, 5vw, 40px);
 }
 
 .header h1 {
-  /* Ensuring the main title stays on one line and scales dynamically */
   white-space: nowrap;
   font-size: clamp(18px, 6vw, 36px);
 }
@@ -72,7 +70,6 @@ I also mastered creating the "diamond" shape layout on the desktop view using a 
   gap: 30px;
 }
 
-/* Positioning cards specifically within the grid */
 .cyan {
   grid-column: 1;
   grid-row: 2/4;
