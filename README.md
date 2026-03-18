@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [###]
-- Live Site URL: [###]
+- Solution URL: [https://www.frontendmentor.io/solutions/four-card-feature-section-using-react-AdqKivmk_1]
+- Live Site URL: [https://genuine-croissant-ff519d.netlify.app]
 
 ## My process
 
